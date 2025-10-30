@@ -6,7 +6,7 @@ Atualmente, o foco está na implementação do **movimento do personagem**.
 
 ## Funcionalidades já iniciadas
 - Movimento básico do personagem (WASD/setas).
-- Issue criada para correção de bug no movimento diagonal.
+- Issue criada para correção de bug no movimento.
 
 ## Próximas funcionalidades planeadas
 - Sistema de combate.
