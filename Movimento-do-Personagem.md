@@ -4,7 +4,7 @@
 Permitir que o jogador se mova em todas as direções usando WASD ou setas.
 
 ## Estado atual
-- Criado script `PlayerMovement.cs` (skeleton).
+- Criado script `PlayerMovement.cs`.
 - Commit inicial feito na branch `desenvolver-movimento-personagem`.
 
 ## Problemas encontrados
