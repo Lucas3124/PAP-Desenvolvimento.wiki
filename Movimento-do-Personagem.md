@@ -12,4 +12,4 @@ Permitir que o jogador se mova em todas as direções usando WASD ou setas.
 
 ## Próximos passos
 - Corrigir velocidade no movimento diagonal.
-- Adicionar animações de corrida e idle.
+- Adicionar animações de corrida.
