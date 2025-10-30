@@ -2,7 +2,7 @@
 
 ## Descrição do Projeto
 Knightborn é um jogo 2D de ação e aventura em desenvolvimento.  
-Atualmente, o foco está na implementação do **movimento do personagem**.
+Atualmente, o foco está na implementação do movimento do personagem.
 
 ## Funcionalidades já iniciadas
 - Movimento básico do personagem (WASD/setas).
