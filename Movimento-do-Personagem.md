@@ -8,7 +8,7 @@ Permitir que o jogador se mova em todas as direções usando WASD ou setas.
 - Commit inicial feito na branch `desenvolver-movimento-personagem`.
 
 ## Problemas encontrados
-- Bug no movimento diagonal (velocidade maior que o esperado).
+- Bug no movimento diagonal.
 
 ## Próximos passos
 - Corrigir velocidade no movimento diagonal.
